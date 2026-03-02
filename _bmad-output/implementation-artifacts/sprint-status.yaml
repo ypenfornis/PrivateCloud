@@ -1,0 +1,140 @@
+# generated: 2026-03-02
+# project: PrivateCloud
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-03-02
+project: PrivateCloud
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Epic 1: Foundation Infrastructure & Secure Access
+  # Phase 1 (MVP Day 1) — 10 stories
+  # ─────────────────────────────────────────────────────────────────────────
+  epic-1: backlog
+  1-1-platform-foundation-deployment: backlog
+  1-2-secure-multi-site-network: backlog
+  1-3-https-gateway-with-auto-renewal: backlog
+  1-4-centralized-identity-service: backlog
+  1-5-multi-factor-authentication-enforcement: backlog
+  1-6-role-based-access-control: backlog
+  1-7-device-trust-levels-session-policies: backlog
+  1-8-instant-session-revocation: backlog
+  1-9-encrypted-service-communication: backlog
+  1-10-mfa-brute-force-protection: backlog
+  epic-1-retrospective: optional
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Epic 2: Distributed Storage & Data Protection
+  # Phase 1 (MVP Day 1) — 9 stories
+  # ─────────────────────────────────────────────────────────────────────────
+  epic-2: backlog
+  2-1-zfs-dual-pool-encrypted-storage: backlog
+  2-2-private-user-isolation: backlog
+  2-3-storage-capacity-provisioning: backlog
+  2-4-automated-snapshot-scheduling: backlog
+  2-5-inter-site-data-replication: backlog
+  2-6-immutable-backup-protection: backlog
+  2-7-ransomware-detection: backlog
+  2-8-encryption-key-rotation: backlog
+  2-9-disaster-recovery-testing: backlog
+  epic-2-retrospective: optional
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Epic 3: Cloud File Experience
+  # Phase 1 (MVP Day 1) — 13 stories
+  # ─────────────────────────────────────────────────────────────────────────
+  epic-3: backlog
+  3-1-nextcloud-platform-deployment: backlog
+  3-2-web-file-access-interface: backlog
+  3-3-macos-desktop-sync-client: backlog
+  3-4-ios-mobile-sync-client: backlog
+  3-5-secure-file-sharing: backlog
+  3-6-instant-share-revocation: backlog
+  3-7-file-version-history: backlog
+  3-8-sharing-activity-audit-trail: backlog
+  3-9-sensitive-actions-audit-trail: backlog
+  3-10-nextcloud-security-hardening: backlog
+  3-11-windows-desktop-sync-client: backlog
+  3-12-linux-desktop-sync-client: backlog
+  3-13-android-mobile-sync-client: backlog
+  epic-3-retrospective: optional
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Epic 4: Resilience, Observability & Incident Management
+  # Phase 1 (MVP Day 1) — 13 stories
+  # ─────────────────────────────────────────────────────────────────────────
+  epic-4: backlog
+  4-1-prometheus-metrics-collection: backlog
+  4-2-grafana-dashboards-basic-supervision: backlog
+  4-3-loki-log-aggregation: backlog
+  4-4-ntfy-critical-alerts: backlog
+  4-5-alertmanager-full-stack: backlog
+  4-6-remote-service-management: backlog
+  4-7-ssh-bastion-with-audit-trail: backlog
+  4-8-incident-confinement-procedures: backlog
+  4-9-formal-incident-response-plan: backlog
+  4-10-simplified-host-interface: backlog
+  4-11-traceable-intervention-requests: backlog
+  4-12-out-of-band-monitoring-dead-mans-switch: backlog
+  4-13-emergency-platform-secret-rotation-playbook: backlog
+  epic-4-retrospective: optional
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Epic 5: Intelligent Photo Management
+  # Phase 2 (Post-MVP) — 6 stories
+  # ─────────────────────────────────────────────────────────────────────────
+  epic-5: backlog
+  5-1-photo-library-organization: backlog
+  5-2-local-facial-recognition-engine: backlog
+  5-3-face-clustering-search: backlog
+  5-4-album-management: backlog
+  5-5-manual-face-correction: backlog
+  5-6-biometric-data-protection: backlog
+  epic-5-retrospective: optional
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Epic 6: Geographic Media Exploration
+  # Phase 2 (Post-MVP) — 5 stories
+  # ─────────────────────────────────────────────────────────────────────────
+  epic-6: backlog
+  6-1-openstreetmap-tile-server: backlog
+  6-2-interactive-map-interface: backlog
+  6-3-media-geolocation-extraction: backlog
+  6-4-media-marker-display-click-navigation: backlog
+  6-5-media-carousel-nearby-browsing: backlog
+  epic-6-retrospective: optional
